@@ -1,0 +1,164 @@
+{
+  "username": "amaterasu0001",
+  "header": {
+    "name": "MAHIR FAISAL",
+    "role": "B.Sc. in Computer Science & Engineering, AUST",
+    "focus": "Full-stack developer · AI agents & software reliability",
+    "location": "Dhaka, Bangladesh"
+  },
+  "about": [
+    {
+      "msg": "research: silent failures in AI code-repair agents",
+      "date": "present"
+    },
+    {
+      "msg": "feat: real-time hand-gesture recognition with MediaPipe",
+      "date": "2026"
+    },
+    {
+      "msg": "feat: A.V.I.A. crew-health platform, NASA Space Apps",
+      "date": "Oct 2026"
+    },
+    {
+      "msg": "feat: portfolio with live GitHub data (React, TypeScript)",
+      "date": "2026"
+    },
+    {
+      "msg": "init: B.Sc. in CSE at Ahsanullah University (AUST)",
+      "date": "start"
+    }
+  ],
+  "stack": [
+    {
+      "name": "C",
+      "icon": "c"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "A.V.I.A.",
+      "repo": "Nasa_App",
+      "url": "https://github.com/amaterasu0001/Nasa_App",
+      "description": "Offline-first, AI-driven crew health monitoring for long-duration spaceflight. NASA Space Apps Challenge 2026.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Fastify",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Jutsu Arena",
+      "repo": "Jutsu-Arena-",
+      "url": "https://github.com/amaterasu0001/Jutsu-Arena-",
+      "description": "Real-time hand-gesture recognition in the browser: MediaPipe hand tracking with a Python pose classifier.",
+      "language": "TypeScript",
+      "tags": [
+        "MediaPipe",
+        "Three.js",
+        "Python"
+      ]
+    },
+    {
+      "name": "Silent Failures",
+      "repo": "Dataset-Silent-Failure-",
+      "url": "https://github.com/amaterasu0001/Dataset-Silent-Failure-",
+      "description": "Research dataset of AI-agent patches that pass the test suite but are still incorrect.",
+      "language": "Python",
+      "tags": [
+        "SWE-bench",
+        "Research",
+        "Dataset"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "repo": "Portfolio",
+      "url": "https://github.com/amaterasu0001/Portfolio",
+      "description": "Personal developer portfolio with live data from the GitHub API.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/mahirfaisal0001"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/amaterasu0001"
+    },
+    {
+      "label": "Portfolio",
+      "icon": "web",
+      "url": "https://mahirfaisal.vercel.app"
+    }
+  ]
+}

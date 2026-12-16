@@ -1,32 +1,24 @@
-# About Me 
+<!-- Made by profile/render.mjs. To change anything, edit profile/config.json and push. -->
+<div align="center">
 
-🎯Current Focus:  
-🌐Web Development: Learning JavaScript and React.
-  
-## 🌐 Socials:  
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/MadaraUchiha00001)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/madaraa_uchihaaa__/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amaterasu0001/)  
- 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)  
-## 📊 GitHub Stats:  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amaterasu0001&show_icons=true&theme=dark)  
-![GitHub Streak](https://streak-stats.demolab.com/?user=amaterasu0001&theme=dark)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amaterasu0001&layout=compact&theme=dark)  
-![Profile Views](https://komarev.com/ghpvc/?username=amaterasu0001&color=brightgreen)  
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MAHIR FAISAL: B.Sc. in Computer Science &amp; Engineering, AUST, Dhaka, Bangladesh"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: research: silent failures in AI code-repair agents; feat: real-time hand-gesture recognition with MediaPipe; feat: A.V.I.A. crew-health platform, NASA Space Apps; feat: portfolio with live GitHub data (React, TypeScript); init: B.Sc. in CSE at Ahsanullah University (AUST)"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: C, C++, Java, Python, JavaScript, TypeScript, HTML5, CSS, React, Node.js, Express, MongoDB, PostgreSQL, Tailwind, Three.js, Git"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 412 commits in the past year, 23 PRs, 9 issues, 14 stars, 11 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 45%, Python 22%, JavaScript 15%, C++ 8%, C 6%, Other 4%"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="956 contributions in the last year, longest streak 31 days"></picture>
 
- 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
+<a href="https://github.com/amaterasu0001/Nasa_App"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="A.V.I.A.: Offline-first, AI-driven crew health monitoring for long-duration spaceflight. NASA Space Apps Challenge 2026."></picture></a> <a href="https://github.com/amaterasu0001/Jutsu-Arena-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Jutsu Arena: Real-time hand-gesture recognition in the browser: MediaPipe hand tracking with a Python pose classifier."></picture></a>
+
+<a href="https://github.com/amaterasu0001/Dataset-Silent-Failure-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Silent Failures: Research dataset of AI-agent patches that pass the test suite but are still incorrect."></picture></a> <a href="https://github.com/amaterasu0001/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Portfolio: Personal developer portfolio with live data from the GitHub API."></picture></a>
+
+<a href="https://linkedin.com/in/mahirfaisal0001"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img src="profile/cards/link-1-light.svg" width="32%" alt="LinkedIn"></picture></a> <a href="https://github.com/amaterasu0001"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-light.svg" width="32%" alt="GitHub"></picture></a> <a href="https://mahirfaisal.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img src="profile/cards/link-3-light.svg" width="32%" alt="Portfolio"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+
+</div>
